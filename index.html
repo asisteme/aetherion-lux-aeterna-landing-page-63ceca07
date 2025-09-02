@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aetherion Lux Aeterna</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&amp;family=Montserrat:wght@300;400;600&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1 class="logo">Aetherion&nbsp;Lux&nbsp;Aeterna</h1>
+        <nav>
+          <ul>
+            <li><a href="#about">Essence</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+          </ul>
+        </nav>
+        <button class="btn-primary" onclick="document.getElementById('membership').scrollIntoView({behavior:'smooth'})">Request Invitation</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?auto=format&amp;fit=crop&amp;w=1920&amp;q=80" alt="Private island dock" />
+      <div class="hero-overlay">
+        <h2>Where Serenity Meets Boundless Luxury</h2>
+        <p>Crafting journeys that transcend imagination.</p>
+      </div>
+    </section>
+
+    <main>
+      <section id="about" class="section fade-in">
+        <div class="container">
+          <h3>Our Essence</h3>
+          <p>Aetherion Lux Aeterna exists to orchestrate moments of sublime calm, seamlessly merging innovation and artistry to redefine what the world calls luxury travel. Every experience is a bespoke masterpiece, meticulously curated to resonate with the soul.</p>
+        </div>
+      </section>
+
+      <section id="destinations" class="section gallery fade-in">
+        <div class="container">
+          <h3>Curated Destinations</h3>
+          <div class="gallery-wrapper">
+            <figure>
+              <img src="https://images.pexels.com/photos/210327/pexels-photo-210327.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Maldivian Overwater Villa" />
+              <figcaption>Maldivian Overwater Serenity</figcaption>
+            </figure>
+            <figure>
+              <img src="https://images.pexels.com/photos/1722183/pexels-photo-1722183.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Swiss Alps Chalet" />
+              <figcaption>Swiss Alpine Retreat</figcaption>
+            </figure>
+            <figure>
+              <img src="https://images.pexels.com/photos/2581922/pexels-photo-2581922.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Japanese Ryokan" />
+              <figcaption>Kyoto Zen Ryokan</figcaption>
+            </figure>
+            <figure>
+              <img src="https://images.pexels.com/photos/4505976/pexels-photo-4505976.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Patagonian Glamping" />
+              <figcaption>Patagonian Wilderness Camp</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section fade-in">
+        <div class="container services-grid">
+          <h3>Our Services</h3>
+          <div class="service">
+            <h4>Bespoke Travel Design</h4>
+            <p>From private islands to alpine chalets, our designers craft itineraries that mirror your personal narrative.</p>
+          </div>
+          <div class="service">
+            <h4>24/7 Elite Concierge</h4>
+            <p>Your dedicated concierge anticipates every need, ensuring seamless perfection from departure to return.</p>
+          </div>
+          <div class="service">
+            <h4>Exclusive Partnerships</h4>
+            <p>Access the inaccessible—private galleries, after-hours museum tours, Michelin-star kitchens, and beyond.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="section fade-in">
+        <div class="container">
+          <h3>Client Testimonials</h3>
+          <blockquote>
+            “Aetherion crafted a journey through Japan that felt like a dream painted in delicate brush strokes. Every detail was profound serenity.”
+            <cite>— Amelia R., Art Collector</cite>
+          </blockquote>
+          <blockquote>
+            “Their concierge anticipated desires I hadn't yet realized. True luxury is effortless, and Aetherion perfected it.”
+            <cite>— Luca D., Entrepreneur</cite>
+          </blockquote>
+        </div>
+      </section>
+
+      <section id="membership" class="section membership-cta fade-in">
+        <div class="container">
+          <h3>Membership Invitation</h3>
+          <p>Entry to Aetherion Lux Aeterna is by invitation only. Submit your request, and our curators will craft your inaugural voyage.</p>
+          <form class="membership-form" onsubmit="event.preventDefault(); alert('Thank you. Our curators will contact you soon.');">
+            <input type="text" placeholder="Full Name" required />
+            <input type="email" placeholder="Email Address" required />
+            <textarea rows="4" placeholder="Tell us about your dream journey…" required></textarea>
+            <button type="submit" class="btn-primary">Submit Request</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&amp;copy; 2024 Aetherion Lux Aeterna. All rights reserved.</p>
+        <ul class="social">
+          <li><a href="#" aria-label="Instagram">Instagram</a></li>
+          <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+          <li><a href="#" aria-label="Twitter">Twitter</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
